@@ -435,10 +435,10 @@
           <div style="font:600 25px Georgia; color:oklch(45% 0.1 62); line-height:1;">${p.dayNum}</div>
           <div style="font:600 12.5px Georgia; color:oklch(56% 0.04 65); letter-spacing:.4px;">${esc(p.weekday)}<span style="margin:0 7px; opacity:.45;">·</span>${esc(p.timeLabel)}</div>
         </div>
-        <div data-body="post" style="font-size:14.5px; line-height:1.50; color:oklch(20% 0.012 62); margin-top:9px; white-space:pre-wrap; text-wrap:pretty; font-family:Georgia; text-align:left">${esc(p.text)}</div>
+        <div data-body="post" style="font-size:14.5px; line-height:1.50; color:oklch(20% 0.012 62); margin-top:9px; white-space:pre-wrap; font-family:Georgia; text-align:left">${esc(p.text)}</div>
         ${p.hasRepost ? `
         <div style="margin-top:12px; padding:12px 14px; background:rgba(255,251,242,0.42); border-radius:12px; border-left:4px solid oklch(75% 0.183 55.934 / 0.7);">
-          <div data-body="quote" style="font-size:14.5px; line-height:1.78; color:oklch(40% 0.02 60); white-space:pre-wrap; text-wrap:pretty; font-family:Georgia">${esc(p.repostText)}</div>
+          <div data-body="quote" style="font-size:14.5px; line-height:1.78; color:oklch(40% 0.02 60); white-space:pre-wrap; font-family:Georgia">${esc(p.repostText)}</div>
           ${p.repostHasImg ? `<div style="display:grid; grid-template-columns:repeat(${p.repostCols},1fr); gap:5px; margin:10px auto 0; max-width:min(420px,calc(100% - 8px));">${p.repostImages.map(im=>`<img src="${esc(im)}" loading="lazy" decoding="async" data-lb="${esc(im)}" alt="" style="width:100%; aspect-ratio:${p.repostCols===1?'4/3':'1'}; object-fit:cover; border-radius:7px; background:oklch(92% 0.01 92); cursor:zoom-in;">`).join('')}</div>` : ''}
         </div>` : ''}
         ${p.hasImg ? `<div style="display:grid; grid-template-columns:repeat(${p.cols},1fr); gap:5px; margin:12px auto 0; max-width:min(460px,calc(100% - 8px));">${p.images.map(im=>`<img src="${esc(im)}" loading="lazy" decoding="async" data-lb="${esc(im)}" alt="" style="width:100%; aspect-ratio:${p.cols===1?'4/3':'1'}; object-fit:cover; border-radius:9px; background:oklch(92% 0.01 92); cursor:zoom-in;">`).join('')}</div>` : ''}
